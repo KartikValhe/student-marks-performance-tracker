@@ -1,0 +1,10 @@
+# Ignore build folders
+/build/
+/dist/
+/nbproject/private/
+
+# Ignore compiled files
+*.class
+
+# Ignore database config
+config.properties
